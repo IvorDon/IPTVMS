@@ -1,6 +1,6 @@
 ﻿#EXTM3U
 
-#EXTINF:-1, tvg-id="MS ZJB" tvg-logo="New Logo" tvg-name="Radio Montserrat"  group-title="Montserrat",ZJB Radio
+#EXTINF:-1, tvg-id="MS ZJB" tvg-logo="https://github.com/IvorDon/IPTVMS/blob/main/ZJB%20Logo.png?raw=true" tvg-name="Radio Montserrat"  group-title="Montserrat",ZJB Radio
 http://stream.radiojar.com/mmbg3hfk2v8uv.m3u
 
 #EXTINF:0, tvg-id="MS GIU" tvg-logo="https://github.com/IvorDon/IPTVMS/blob/dcbdbf46d7882ea3104dcccd9ca2a2cf8b6e62e8/GIU%20Logo.jpg?raw=true" tvg-name="GIU MS Offline"  group-title="Montserrat",GIU Offline
