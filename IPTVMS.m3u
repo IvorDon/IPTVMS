@@ -3,7 +3,7 @@
 #EXTINF:-1, tvg-id="MS ZJB" tvg-logo="New Logo" tvg-name="Radio Montserrat"  group-title="Montserrat",ZJB Radio
 http://stream.radiojar.com/mmbg3hfk2v8uv
 
-#EXTINF:-1, tvg-id="New EPG" tvg-logo="https://github.com/IvorDon/IPTVMS/blob/fa6caf20f199284a5e985b2472c3f7717658aa41/GIU%20Logo.jpg" tvg-name="GIU MS Offline"  group-title="Montserrat Local",GIU MS Offline
+#EXTINF:0, tvg-id="New EPG" tvg-logo="https://github.com/IvorDon/IPTVMS/blob/dcbdbf46d7882ea3104dcccd9ca2a2cf8b6e62e8/GIU%20Logo.jpg?raw=true" tvg-name="GIU MS Offline"  group-title="Montserrat",MS GIU Offline
 https://www.youtube.com/watch?v=28T9UjBx2W4
 
 #EXTINF:-1, tvg-id="New EPG" tvg-logo="New Logo" tvg-name="3ABN"  group-title="Montserrat Local",3ABN
