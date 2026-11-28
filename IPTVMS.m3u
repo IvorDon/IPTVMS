@@ -1,6 +1,6 @@
 ﻿#EXTM3U
 
-#EXTINF:-1, tvg-id="New EPG" tvg-logo="New Logo" tvg-name="LiveIslands MS Offline"  group-title="Montserrat Local",LiveIslands MS Offline
+#EXTINF:-1, tvg-id="MS ZJB" tvg-logo="New Logo" tvg-name="Radio Montserrat"  group-title="Montserrat",ZJB Radio
 https://youtu.be/Qicpi_hbnig
 
 #EXTINF:-1, tvg-id="New EPG" tvg-logo="https://github.com/IvorDon/IPTVMS/blob/fa6caf20f199284a5e985b2472c3f7717658aa41/GIU%20Logo.jpg" tvg-name="GIU MS Offline"  group-title="Montserrat Local",GIU MS Offline
